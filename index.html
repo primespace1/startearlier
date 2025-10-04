@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Start Earlier — Hero 6 + Goals</title>
+<style>
+:root{
+  --blue:#2563eb; --blue2:#1e40af; --yellow:#facc15;
+  --ink:#0b1324; --muted:#566178; --bg:#f7fafc; --line:#e8eef8; --white:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', sans-serif;}
+a{text-decoration:none;color:inherit}
+.container{width:min(1100px,92%);margin:0 auto}
+.muted{color:var(--muted)}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:none;padding:12px 18px;border-radius:12px;font-weight:800;transition:.2s transform}
+.btn:hover{transform:translateY(-2px)}
+.btn.outline{background:transparent;border:2px solid var(--blue);color:var(--blue)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease, transform .6s ease;transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+
+/* Header */
+.header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0}
+.brand{display:flex;align-items:center;gap:10px}
+.logo{width:40px;height:40px;border-radius:10px;background:var(--yellow);display:grid;place-items:center;font-weight:800}
+.name{font-weight:800} .name span{color:var(--blue)}
+.menu{display:flex;gap:14px;align-items:center}
+@media(max-width:720px){ .menu{display:none} }
+
+/* Hero #6 (Glass) */
+.hero{min-height:78vh;display:grid;place-items:center;overflow:hidden;position:relative;background:#0b1020;color:#dbe4ff}
+.hero .bg{position:absolute;inset:0;
+  background:url('data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEA8QDw8QDw8QDw8PDw8PDw8QFREWFhUVFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGxAQGzIlHyUtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAKABXgMBIgACEQEDEQH/xAAaAAEAAwEBAQAAAAAAAAAAAAAAAgMEAQUG/8QAMhABAAEDAwMDAwQCAwAAAAAAAAECAwQAESESMRMiQVEUMnEyQnKBkaGx0eHwI//EABgBAQEBAQEAAAAAAAAAAAAAAAABAgME/8QAHhEBAQEBAAMBAQAAAAAAAAAAAAERAgMhEjFBUfD/2gAMAwEAAhEDEQA/AN8QAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA...') center/cover no-repeat; opacity:.35}
+.hero .glass{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  background:linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.06));
+  border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+.hero .wrapin{display:grid;place-items:center;min-height:72vh}
+.hero h1{margin:.3rem 0 .4rem;font-size:clamp(24px,3.6vw,42px)}
+.hero p.lead{margin:0;color:#f0f4ff}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+
+/* Generic section spacing */
+.section{padding:48px 0}
+.title h2{margin:.2rem 0}
+</style>
+<style>
+/* Goals specific styles */
+
+:root{
+  --blue:#2563eb; --blue2:#1e40af; --yellow:#facc15;
+  --ink:#0b1324; --muted:#566178; --bg:#f7fafc; --line:#e8eef8; --white:#fff;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font-family:"Cairo",system-ui,Segoe UI,Roboto,Arial,sans-serif}
+.container{width:min(1100px,92%);margin:0 auto}
+.title h2{margin:.2rem 0}
+.muted{color:var(--muted)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease, transform .6s ease;transition-delay:var(--d,0s)}
+.reveal.in{opacity:1;transform:none}
+.section{padding:48px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.badge{display:inline-block;background:#e7f0ff;color:#1e40af;border-radius:999px;padding:6px 10px;font-weight:800}
+
+
+.wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;perspective:1000px}
+.g{transition:.3s transform,.3s box-shadow;transform:rotateX(0) rotateY(0);box-shadow:0 10px 24px rgba(2,6,23,.06)}
+.g:hover{transform:translateY(-4px) rotateX(3deg) rotateY(-3deg);box-shadow:0 16px 32px rgba(2,6,23,.12)}
+@media(max-width:900px){.wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{grid-template-columns:1fr}}
+
+</style>
+<style>
+/* About (Glass rows) */
+.section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;align-items:center}
+.about-card{background:linear-gradient(180deg,rgba(255,255,255,.6),rgba(255,255,255,.5));
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  border:1px solid rgba(30,64,175,.12);border-radius:14px;padding:16px}
+.about-bullets{display:grid;gap:8px;margin-top:10px}
+.about-ill {
+    background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600') center/cover no-repeat !important;
+    min-height: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+@media(max-width:920px){.about-wrap{grid-template-columns:1fr}}
+
+/* Curriculum (flat cards) */
+.curr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.curr-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;transition:.2s transform}
+.curr-card:hover{transform:translateY(-3px)}
+.curr-badge{display:inline-block;background:#e7f0ff;color:#1e40af;border-radius:999px;padding:6px 10px;font-weight:800}
+@media(max-width:900px){.curr-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.curr-grid{grid-template-columns:1fr}}
+</style>
+<style>
+/* Outcomes */
+.out-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.out-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+@media(max-width:900px){.out-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.out-grid{grid-template-columns:1fr}}
+
+/* Team */
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.team-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.avatar{width:74px;height:74px;border-radius:50%;margin:0 auto 8px;background:
+  radial-gradient(40px 28px at 70% 30%, #2563eb33, transparent 70%), #f0f4ff;border:1px solid #eaeefe}
+@media(max-width:900px){.team-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.team-grid{grid-template-columns:1fr}}
+
+/* Testimonials slider */
+.slider{position:relative;overflow:hidden}
+.slides{display:flex;gap:16px;transition:transform .6s ease}
+.slide{min-width:100%}
+.slide .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.navbtn{position:absolute;top:50%;transform:translateY(-50%);background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px;cursor:pointer}
+.navbtn.prev{inset-inline-start:8px}
+.navbtn.next{inset-inline-end:8px}
+.dots{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.dot{width:8px;height:8px;border-radius:50%;background:#d0d7e6}
+.dot.active{background:#2563eb}
+
+/* Pricing + Schedule */
+.pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.price-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px}
+.pill{display:inline-block;background:#fff4c3;border:1px solid #ffe58a;color:#7a5a00;padding:4px 10px;border-radius:999px;margin-top:6px}
+.price{font-size:1.6rem;font-weight:800;margin:8px 0}
+.flag{display:inline-block;background:#2563eb;color:#fff;padding:4px 10px;border-radius:999px}
+.schedule-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:12px}
+@media(max-width:900px){.pricing-grid,.schedule-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.pricing-grid,.schedule-grid{grid-template-columns:1fr}}
+
+/* FAQ */
+.accordion{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px}
+.accordion summary{cursor:pointer;font-weight:800}
+
+/* Contact */
+.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact-form .input, .contact-form textarea{width:100%;padding:12px;border:2px solid var(--line);border-radius:10px;background:#fff}
+.contact-form textarea{grid-column:1/-1}
+.form-actions{display:flex;gap:10px;flex-wrap:wrap}
+
+/* WhatsApp float */
+.wa-float{position:fixed;z-index:70;inset-inline-end:16px;bottom:16px;display:inline-flex;align-items:center;gap:8px;
+  background:#25D366;color:#fff;padding:12px 14px;border-radius:999px;box-shadow:0 12px 26px rgba(2,6,23,.12);font-weight:800}
+.wa-txt{display:block}
+@media(max-width:520px){ .wa-txt{display:none} }
+</style>
+<style>
+    #testimonials .testimonial-card {
+        background: linear-gradient(180deg, rgba(255,255,255,.8), rgba(255,255,255,.6));
+        border: 1px solid rgba(30,64,175,.1);
+        border-radius: 14px;
+        padding: 16px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        transition: transform .2s;
+    }
+    #testimonials .testimonial-card:hover {transform: translateY(-3px);}
+    #testimonials .testimonial-author {
+        margin-top: 8px;
+        font-weight: bold;
+        color: #1e3a8a;
+    }
+    </style>
+<style>
+    #testimonials .slides { gap: 20px; }
+    #testimonials .slide .card {
+        background: linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.75));
+        border: 1px solid rgba(30,64,175,.12);
+        border-radius: 16px;
+        padding: 22px;
+        font-size: 1.05rem;
+        line-height: 1.8;
+        box-shadow: 0 8px 24px rgba(2,6,23,.08);
+    }
+    #testimonials .who { display:block; margin-top:10px; font-weight:800; color:#1e40af; }
+    </style>
+<style>
+    .price{display:none}
+    .cta-book{margin-top:10px;display:inline-block;background:#2563eb;color:#fff;padding:10px 14px;border-radius:10px;font-weight:800}
+    </style>
+<style>
+.whatsapp-float {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    bottom: 20px;
+    right: 20px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    line-height: 60px;
+    box-shadow: 2px 2px 3px #999;
+    z-index: 100;
+    text-decoration: none;
+}
+</style><style>
+.brand{display:flex;align-items:center;gap:12px}
+.brand-logo{height:44px;width:auto;display:block}
+@media(max-width:720px){.brand-logo{height:38px}}
+
+footer {}
+footer a{color:#fff !important}
+footer .muted{color:#e6efff !important}
+.footer-logo{height:54px;width:auto;display:block;margin-bottom:10px}
+</style>
+<style>
+    /* Testimonials bigger cards & fade/slide */
+    #testimonials .slides { gap: 20px; }
+    #testimonials .slide .card {
+        background: linear-gradient(180deg, rgba(255,255,255,.9), rgba(255,255,255,.75));
+        border: 1px solid rgba(30,64,175,.12);
+        border-radius: 16px;
+        padding: 22px;
+        font-size: 1.06rem;
+        line-height: 1.8;
+        box-shadow: 0 10px 26px rgba(2,6,23,.08);
+        transform: translateY(8px);
+        opacity: .98;
+        transition: transform .35s ease;
+    }
+    #testimonials .slide .card:hover { transform: translateY(0); }
+    #testimonials .who { display:block; margin-top:10px; font-weight:800; color:#1e40af; }
+    </style>
+<style>
+.social-icons{display:flex;gap:10px;align-items:center;margin-inline-start:10px;flex-wrap:wrap}
+.social-icons .sicon{display:inline-flex;width:34px;height:34px;border-radius:999px;background:#fff;border:1px solid #e9eef8;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(2,6,23,.06)}
+.social-icons .sicon img{width:20px;height:20px;display:block}
+footer .social-icons .sicon{background:rgba(255,255,255,.96);border:none}
+</style>
+<style>
+@keyframes popin{0%{opacity:0;transform:translateY(18px) scale(.98)}100%{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease, transform .6s ease;will-change:transform}
+.reveal.in{animation:popin .6s ease forwards}
+.card:hover{transform:translateY(-3px)}
+</style>
+<script>
+// IntersectionObserver already exists possibly; ensure one is present
+if(!window._revealInit){
+  const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.18});
+  document.querySelectorAll('.reveal, .card').forEach(el=>io.observe(el));
+  window._revealInit = true;
+}
+</script>
+<style>
+/* Navbar layout & hamburger */
+.header .nav{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.menu{display:flex;gap:14px;align-items:center}
+.menu a{white-space:nowrap}
+.hamburger{display:none;cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:8px;background:#fff}
+.hamburger span{display:block;width:22px;height:2px;background:#0b1324;margin:4px 0;transition:.25s}
+/* Social icons compact */
+.social-icons{display:flex;gap:8px;align-items:center;margin-inline-start:8px}
+.social-icons .sicon{width:30px;height:30px}
+.social-icons .sicon img{width:18px;height:18px}
+/* Mobile */
+@media(max-width:900px){
+  .menu{display:none;position:absolute;top:64px;inset-inline:0;background:#fff;border-bottom:1px solid var(--line);padding:12px;flex-direction:column;gap:10px;z-index:60}
+  .menu.open{display:flex;animation:menudrop .18s ease}
+  .hamburger{display:block}
+  .social-icons{margin-inline-start:0}
+  .menu .social-icons{justify-content:flex-start;gap:10px}
+}
+@keyframes menudrop{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+</style>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  const hamb = document.querySelector('.hamburger');
+  const menu = document.querySelector('.menu');
+  if(hamb && menu){
+    hamb.addEventListener('click', ()=>{
+      const open = menu.classList.toggle('open');
+      hamb.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+});
+</script>
+<style>
+.topstrip{position:fixed;top:0;left:0;right:0;height:34px;background:#1e40af;color:#fff;z-index:80;transform:translateY(0);transition:transform .25s ease}
+.topstrip.hide{transform:translateY(-100%)}
+.topstrip-inner{width:min(1100px,92%);margin:0 auto;height:100%;display:flex;gap:10px;align-items:center;justify-content:flex-end}
+.ticon{display:inline-flex;width:28px;height:28px;border-radius:999px;align-items:center;justify-content:center;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18)}
+.ticon img{width:18px;height:18px;display:block;filter:drop-shadow(0 1px 0 rgba(0,0,0,.2))}
+/* push page content down so header not overlapped */
+body{}
+/* ensure header stays below strip */
+.header{top:0}
+@media(max-width:720px){ .topstrip-inner{justify-content:center} }
+</style>
+<script>
+(function(){
+  let lastY = window.scrollY;
+  const bar = document.querySelector('.topstrip');
+  if(!bar) return;
+  window.addEventListener('scroll', ()=>{
+    const y = window.scrollY;
+    if(y > lastY + 4){ bar.classList.add('hide'); } 
+    else if(y < lastY - 4){ bar.classList.remove('hide'); }
+    lastY = y;
+  }, {passive:true});
+})();
+</script>
+<style>
+/* Bigger header logo */
+.brand-logo{height:58px;width:auto;display:block}
+@media(max-width:720px){.brand-logo{height:46px}}
+
+/* Footer links block */
+.footer-links{display:flex;flex-wrap:wrap;gap:12px;margin:10px 0 6px}
+.footer-links a{color:#fff !important;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.18);
+  padding:6px 10px;border-radius:999px;font-weight:700;transition:.2s transform,.2s background}
+.footer-links a:hover{transform:translateY(-2px);background:rgba(255,255,255,.2)}
+
+/* Footer social icons refined */
+footer .social-icons{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+footer .social-icons .sicon{width:36px;height:36px;border:none;background:#ffffff;display:inline-flex;align-items:center;justify-content:center;border-radius:999px;box-shadow:0 8px 18px rgba(2,6,23,.12);transition:.2s transform}
+footer .social-icons .sicon:hover{transform:translateY(-2px) scale(1.02)}
+footer .social-icons .sicon img{width:20px;height:20px}
+</style><style>
+/* Single WhatsApp Floating Button */
+.wa-float{
+  position:fixed; right:16px; bottom:16px; z-index:90;
+  display:inline-flex; align-items:center; gap:10px;
+  padding:12px 14px; border-radius:999px;
+  background:#25D366; color:#fff; font-weight:800;
+  box-shadow:0 16px 34px rgba(2,6,23,.22); transition:.2s transform,.2s box-shadow, .2s opacity;
+}
+.wa-float img{width:22px;height:22px;display:block}
+.wa-float:hover{transform:translateY(-2px); box-shadow:0 20px 38px rgba(2,6,23,.26)}
+@media(max-width:520px){ .wa-text{display:none} }
+</style><style>
+/* Top strip icons with FA */
+.ticon{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:28px; height:28px; border-radius:999px;
+  background:rgba(255,255,255,.12); border:1px solid rgba(255,255,255,.18);
+  color:#fff; transition:.2s transform,.2s background;
+}
+.ticon:hover{ transform:translateY(-1px); background:rgba(255,255,255,.2); }
+
+/* Footer social icons with FA */
+footer .social-icons .sicon{
+  width:42px; height:42px; border-radius:999px; display:inline-flex; align-items:center; justify-content:center;
+  background:#fff; border:2px solid rgba(255,255,255,.45);
+  box-shadow:0 10px 22px rgba(2,6,23,.14); color:#1e293b;
+  transition:.2s transform,.25s box-shadow,.25s color;
+}
+footer .social-icons .sicon:hover{ transform:translateY(-2px) scale(1.04); box-shadow:0 14px 28px rgba(2,6,23,.18); color:#0b1324; }
+
+/* Single circular WhatsApp floating button */
+.wa-float{
+  position:fixed; right:16px; bottom:16px; z-index:90;
+  width:60px; height:60px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:#25D366; color:#fff; box-shadow:0 16px 34px rgba(2,6,23,.22);
+  transition:.2s transform,.2s box-shadow;
+  text-decoration:none;
+}
+.wa-float:hover{ transform:translateY(-2px); box-shadow:0 20px 38px rgba(2,6,23,.26) }
+.wa-float i{ font-size:26px; }
+</style><style>
+.fa {
+  padding: 15px;
+  font-size: 24px;
+  width: 50px;
+  text-align: center;
+  text-decoration: none;
+  margin: 5px 2px;
+  border-radius: 50%;
+  color: white;
+  display: inline-block;
+}
+
+.fa-facebook { background: #3B5998; }
+.fa-twitter { background: #55ACEE; }
+.fa-instagram { background: #E1306C; }
+.fa-whatsapp { background: #25D366; }
+.fa-youtube { background: #FF0000; }
+
+.fa:hover { opacity: 0.7; }
+</style><style>
+.wa-float{
+  position:fixed; right:16px; bottom:16px; z-index:90;
+  width:60px; height:60px; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:#25D366; color:#fff; box-shadow:0 16px 34px rgba(2,6,23,.22);
+  transition:.2s transform,.2s box-shadow;
+  text-decoration:none;
+}
+.wa-float:hover{ transform:translateY(-2px); box-shadow:0 20px 38px rgba(2,6,23,.26) }
+.wa-float i{ font-size:28px; }
+</style><link crossorigin="anonymous" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" referrerpolicy="no-referrer" rel="stylesheet"/><style>
+.fa {
+  padding: 15px;
+  font-size: 24px;
+  width: 50px;
+  text-align: center;
+  text-decoration: none;
+  margin: 5px 2px;
+  border-radius: 50%;
+  color: white;
+  display: inline-block;
+}
+.fa-facebook { background: #3B5998; }
+.fa-twitter  { background: #55ACEE; }
+.fa-instagram{ background: #E1306C; }
+.fa-whatsapp { background: #25D366; }
+.fa-youtube  { background: #FF0000; }
+.fa:hover { opacity: 0.85; }
+</style><style>
+.topstrip-inner .fa{ width: 34px; height: 34px; line-height: 24px; padding: 10px; font-size: 18px; }
+footer .social-icons .fa{ width: 46px; height: 46px; line-height: 24px; padding: 11px; font-size: 20px; }
+</style><style>
+/* Center FA <i> inside our circular .fa anchors */
+.fa i { line-height: 1; font-size: 20px; vertical-align: middle; }
+.topstrip-inner .fa i { font-size: 18px; }
+</style><style>
+:root{
+  --ink:#0b1324; --bg:#fff; --line:#e8eef8;
+  --wa:#25D366; --yt:#FF0033; --muted:#64748B;
+}
+.topbar{
+  position: sticky; top: 0; z-index: 1000;
+  backdrop-filter: saturate(140%) blur(8px);
+  -webkit-backdrop-filter: saturate(140%) blur(8px);
+  background: color-mix(in oklab, #ffffff 86%, transparent);
+  border-bottom: 1px solid var(--line);
+}
+.topbar__inner{
+  width: min(1100px,92%);
+  margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 0;
+}
+.brand{
+  font-weight: 800; color: var(--ink); text-decoration: none;
+}
+.social{ display:flex; align-items:center; gap:10px; }
+.icon{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:38px; height:38px; border-radius:999px;
+  background:#fff; color:#1f2937;
+  border:1px solid #e9eef8;
+  box-shadow: 0 6px 14px rgba(2,6,23,.06);
+  text-decoration:none;
+  transform: translateY(8px) scale(.98);
+  opacity: 0;
+  animation: iconIn .6s cubic-bezier(.2,.7,.2,1) forwards;
+  transition: transform .2s ease, box-shadow .2s ease, color .2s ease, background .2s ease;
+}
+.icon i{ font-size:18px; line-height:1; }
+.icon:nth-child(1){ animation-delay:.05s }
+.icon:nth-child(2){ animation-delay:.12s }
+.icon:nth-child(3){ animation-delay:.19s }
+.icon:nth-child(4){ animation-delay:.26s }
+.icon:nth-child(5){ animation-delay:.33s }
+@keyframes iconIn{
+  to{ transform:none; opacity:1 }
+}
+.icon:hover, .icon:focus-visible{
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 12px 22px rgba(2,6,23,.12);
+  outline: none;
+}
+.icon--wa{ background: var(--wa); color:#fff; border-color: transparent; }
+.icon--yt{ background: var(--yt); color:#fff; border-color: transparent; }
+.icon:not(.icon--wa):not(.icon--yt){
+  color:#0b1324;
+}
+.icon:not(.icon--wa):not(.icon--yt):hover{
+  background:#f8fafc;
+}
+@media (max-width:720px){
+  .topbar__inner{ padding: 8px 0 }
+  .icon{ width:34px; height:34px }
+  .icon i{ font-size:16px }
+}
+@media (prefers-reduced-motion: reduce){
+  .icon{ animation: none; transform:none; opacity:1; transition:none }
+}
+</style><style>
+/* === Topstrip Font Awesome icons: white, circular, transparent === */
+.topstrip-inner{ display:flex; gap:8px; align-items:center; }
+.topstrip-inner .topicon{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:32px; height:32px; border-radius:50%;
+  background:transparent;
+  border:1px solid rgba(255,255,255,.45);
+  transition:.2s transform,.2s border-color,.2s color;
+}
+.topstrip-inner .topicon i{
+  font-size:15px; line-height:1; color:#fff;
+}
+.topstrip-inner .topicon:hover{
+  transform:translateY(-1px);
+  border-color:rgba(255,255,255,.75);
+}
+@media (max-width:720px){
+  .topstrip-inner .topicon{ width:28px; height:28px }
+  .topstrip-inner .topicon i{ font-size:14px }
+}
+</style><style>
+footer .social-icons .fa {
+    width: 56px !important;
+    height: 56px !important;
+    font-size: 26px !important;
+    line-height: 26px !important;
+    padding: 15px !important;
+}
+</style><style>
+footer .social-icons {
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+footer .social-icons .fa {
+    display:inline-flex !important;
+    align-items:center;
+    justify-content:center;
+    width:56px !important;
+    height:56px !important;
+    font-size:26px !important;
+    line-height:1 !important;
+    padding:0 !important;
+    border-radius:50%;
+    background:#fff;
+    color:#2563eb;
+    box-shadow:0 6px 14px rgba(2,6,23,.12);
+    transition:.2s transform;
+}
+footer .social-icons .fa:hover {
+    transform:translateY(-2px);
+}
+</style><style>
+footer .social-icons {
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-top:10px;
+}
+footer .social-icons a {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:56px;
+    height:56px;
+    border-radius:50%;
+    background:#fff;
+    box-shadow:0 6px 14px rgba(2,6,23,.12);
+    transition:.2s transform;
+}
+footer .social-icons a:hover {
+    transform:translateY(-2px);
+}
+footer .social-icons img {
+    width:26px;
+    height:26px;
+}
+</style><style>
+.hero {
+    background: url('https://images.unsplash.com/photo-1503264116251-35a269479413?w=1600') center/cover no-repeat;
+    color: #fff;
+}
+</style><style>
+.about-ill {
+    background: url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1600') center/cover no-repeat !important;
+    min-height: 300px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+</style>
+<!-- Swiper CSS -->
+<link href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" rel="stylesheet"/>
+<style>
+/* Certificates Slider */
+.certificates .title { text-align:center; margin-bottom:14px }
+.certificates .badge{ background:#e7f0ff; color:#1e40af; }
+.certificates-swiper{ padding:10px 4px; }
+.cert-card{
+  background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden;
+  box-shadow:0 10px 24px rgba(2,6,23,.06);
+  display:flex; flex-direction:column; height:100%;
+  transition:.25s transform, .25s box-shadow;
+}
+.cert-card:hover{ transform:translateY(-4px); box-shadow:0 16px 32px rgba(2,6,23,.12); }
+.cert-media{
+  height:180px; background-size:cover; background-position:center;
+}
+.cert-meta{ padding:14px }
+.cert-meta h3{ margin:.3rem 0 .2rem; font-size:1.05rem }
+.cert-meta p{ margin:0; color:var(--muted); font-size:.95rem; line-height:1.7 }
+
+/* Swiper controls inside certificates */
+.certificates .swiper-button-prev,
+.certificates .swiper-button-next{
+  background:#fff; border:1px solid var(--line); width:36px; height:36px; border-radius:10px;
+  box-shadow:0 8px 18px rgba(2,6,23,.12);
+}
+.certificates .swiper-button-prev::after,
+.certificates .swiper-button-next::after{ font-size:16px; color:#0b1324 }
+.certificates .swiper-pagination-bullet{ width:8px; height:8px; opacity:1; background:#d0d7e6 }
+.certificates .swiper-pagination-bullet-active{ background:#2563eb }
+@media(max-width:560px){ .cert-media{ height:160px } }
+</style>
+<style>
+/* Certificates slider styles */
+.cert-swiper{margin-top:16px}
+.cert-card{
+  background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;
+  box-shadow:0 10px 24px rgba(2,6,23,.06);display:flex;flex-direction:column;height:100%;
+}
+.cert-media{height:180px;background-size:cover;background-position:center}
+.cert-body{padding:14px}
+.cert-body h3{margin:.2rem 0 .3rem;font-size:1.05rem}
+.cert-body p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.6}
+/* Swiper overrides */
+.swiper{padding:6px 6px 30px}
+.swiper-button-prev,.swiper-button-next{width:34px;height:34px;border-radius:999px;background:#fff;border:1px solid var(--line);
+  box-shadow:0 6px 14px rgba(2,6,23,.12)}
+.swiper-button-prev:after,.swiper-button-next:after{font-size:14px;color:#0b1324}
+.swiper-pagination-bullet{opacity:.55}
+.swiper-pagination-bullet-active{background:var(--blue)}
+</style>
+<style>
+    /* تصميم جديد لقسم آراء أولياء الأمور */
+    #testimonials {
+        background: linear-gradient(135deg, #f0f4ff, #ffffff);
+        padding: 60px 0;
+    }
+    #testimonials .title {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    #testimonials .swiper-slide {
+        display: flex;
+        justify-content: center;
+    }
+    #testimonials .testimonial-card {
+        background: white;
+        border-radius: 16px;
+        box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+        padding: 24px;
+        max-width: 340px;
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    #testimonials .testimonial-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    }
+    #testimonials .testimonial-author {
+        font-weight: bold;
+        margin-top: 14px;
+        font-size: 1.1rem;
+        color: #1e40af;
+    }
+    #testimonials .testimonial-text {
+        font-size: 1rem;
+        line-height: 1.6;
+        color: #444;
+    }
+    #testimonials .swiper-pagination-bullet {
+        background: #2563eb;
+        opacity: 0.6;
+    }
+    #testimonials .swiper-pagination-bullet-active {
+        opacity: 1;
+    }
+    </style>
+
+<style>
+#testimonials{background:linear-gradient(180deg,#f8fbff,#ffffff)}
+#testimonials .t-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;
+  box-shadow:0 10px 26px rgba(2,6,23,.08);transition:.25s transform,.25s box-shadow
+}
+#testimonials .t-card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(2,6,23,.12)}
+#testimonials .t-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+#testimonials .t-avatar{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid #e9eef8}
+#testimonials .t-stars{color:#f59e0b;font-size:.95rem;letter-spacing:.5px}
+#testimonials .t-text{margin:0;color:#374151;line-height:1.7}
+#testimonials .swiper{padding:8px 6px 34px}
+#testimonials .swiper-pagination-bullet{background:#c7d2fe;opacity:1}
+#testimonials .swiper-pagination-bullet-active{background:#2563eb}
+</style>
+</head>
+<body>
+<header class="header">
+<div class="container nav">
+<div class="brand"><img alt="شعار الأكاديمية" class="brand-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjkuNTUgMTIyLjkzIj48ZGVmcz48c3R5bGU+LmNscy0xLC5jbHMtNHtmaWxsOiM0ZDRlNTU7fS5jbHMtMntmaWxsOiNmMmRkZDM7fS5jbHMtM3tmaWxsOiMyN2E3ZDE7fS5jbHMtNHtzdHJva2U6I2ZmZjtzdHJva2UtbWl0ZXJsaW1pdDoxMDtzdHJva2Utd2lkdGg6MC45NXB4O30uY2xzLTV7b3BhY2l0eTowLjU7fS5jbHMtNntmaWxsOiNmZmY7fS5jbHMtN3tmaWxsOiNlZjU2OWY7fS5jbHMtOHtmaWxsOiNmNWI3NTM7fS5jbHMtOXtmaWxsOiM4MDNlOTQ7fS5jbHMtMTB7ZmlsbDojMDJhZDUwO30uY2xzLTExe2ZpbGw6I2ZmY2MwOTt9LmNscy0xMntmaWxsOm5vbmU7fS5jbHMtMTN7ZmlsbDojZTc1NTU5O30uY2xzLTE0e2ZvbnQtc2l6ZToyNi4xM3B4O2ZpbGw6IzM4ODZjNztmb250LWZhbWlseTpDaGV3eS1SZWd1bGFyLCBDaGV3eTt9PC9zdHlsZT48L2RlZnM+PGcgaWQ9IkxheWVyXzIiIGRhdGEtbmFtZT0iTGF5ZXIgMiI+PGcgaWQ9IkxheWVyXzEtMiIgZGF0YS1uYW1lPSJMYXllciAxIj48cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik03MC45LDQxLjQxcy45NS0xLjU1LDEuMDYtMS43LjMsMS45MywwLDIsMS4wOC41OSwxLjMuNDQuMzQtMS4yMi40OC0xLC4xNiwxLjMyLjI2LDEuMzYiLz48cGF0aCBjbGFzcz0iY2xzLTIiIGQ9Ik04NC4yOSw2MC4zMXYyLjI2SDUwcy0uMi0zLjEuMjQtMy4zMSwxLjMxLjQzLDIsLjU4LDkuODMtLjUxLDkuOTMtLjUzUzc0LjQ1LDUxLjIsNzYsNTEuNDcsODMuODcsNTQuMjYsODQuMjksNjAuMzFaIi8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNNDQuNDgsNjIuMzhIOTBhMS4xNSwxLjE1LDAsMCwxLDEuMTQsMS4yOGwtMi42MSwyM2ExLjE0LDEuMTQsMCwwLDEtMS4xNCwxSDUwLjY0Ii8+PHBhdGggY2xhc3M9ImNscy0zIiBkPSJNODkuNzksNjIuMzhINDQuMjdhMS4xNSwxLjE1LDAsMCwwLTEuMTQsMS4yOGwyLjYxLDIzYTEuMTUsMS4xNSwwLDAsMCwxLjE0LDFoMy43NiIvPjxlbGxpcHNlIGNsYXNzPSJjbHMtNCIgY3g9Ijc3LjQ5IiBjeT0iODcuNCIgcng9IjcuNjciIHJ5PSI1LjU4IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMzQuMjIgMTIxLjUzKSByb3RhdGUoLTY1LjQzKSIvPjxlbGxpcHNlIGNsYXNzPSJjbHMtNCIgY3g9IjU3LjU3IiBjeT0iODcuNCIgcng9IjUuNTgiIHJ5PSI3LjY3IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMzEuMTMgMzEuODYpIHJvdGF0ZSgtMjQuNTcpIi8+PHBhdGggY2xhc3M9ImNscy0xIiBkPSJNODQuMyw2MS4wNnMtLjM4LTE1LjIzLTkuNi0xOC44NVM0OS45Myw0MC42LDUwLDYwLjM4YzAsMCwzLjcxLDEuNzksMTIuNzYtMUM2Ny40Nyw1OCw3MS41OSw1NSw3Mi40LDU1LjUxcy0xLDQuOTItLjU0LDUuMTcsNC43OC01LjUzLDYtNS42QTYuNDUsNi40NSwwLDAsMSw4NC4zLDYxLjA2WiIvPjxnIGNsYXNzPSJjbHMtNSI+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNjEuNDUsNzAuMkg3NC4yM2EuMzMuMzMsMCwwLDEsLjMyLjM2TDczLjgxLDc3YS4zMi4zMiwwLDAsMS0uMzIuMjhINjMuMTgiLz48cGF0aCBjbGFzcz0iY2xzLTYiIGQ9Ik03NC4xNyw3MC4ySDYxLjM5YS4zMy4zMywwLDAsMC0uMzIuMzZMNjEuOCw3N2EuMzIuMzIsMCwwLDAsLjMyLjI4aDEuMDYiLz48L2c+PHBvbHlnb24gY2xhc3M9ImNscy0zIiBwb2ludHM9IjQwLjIyIDIxLjc5IDQwLjA5IDI0LjkgNDIuNTggMjYuNzcgMzkuNTggMjcuNjEgMzguNTcgMzAuNTYgMzYuODQgMjcuOTcgMzMuNzMgMjcuOTIgMzUuNjYgMjUuNDggMzQuNzUgMjIuNSAzNy42NyAyMy41OCA0MC4yMiAyMS43OSIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTYzLjEzLDcxLjU3YS4xMi4xMiwwLDAsMSwwLC4wOS4yNy4yNywwLDAsMS0uMDguMDdsLS4wOCwwLS4wOC4wNi0uMDYuMDhhLjMuMywwLDAsMCwwLC4xLjExLjExLDAsMCwwLDAsLjA4LjM1LjM1LDAsMCwwLDAsLjA4bC4wNy4wNy4wOC4wOWEuMzcuMzcsMCwwLDEsLjA1LjExLjMuMywwLDAsMSwwLC4xNC4zMi4zMiwwLDAsMSwwLC4xMywxLjQ3LDEuNDcsMCwwLDEtLjA2LjE0bC0uMS4xNC0uMTEuMTItLjEzLjA4YS4yNC4yNCwwLDAsMS0uMTMsMCwuMTYuMTYsMCwwLDEtLjEyLDAsLjEzLjEzLDAsMCwxLS4wNi0uMTEuMTcuMTcsMCwwLDEsMC0uMS4xNi4xNiwwLDAsMSwuMDYtLjA4bC4wNy0uMDhhLjYuNiwwLDAsMCwuMDgtLjA4LjIxLjIxLDAsMCwwLC4wNi0uMDguMTYuMTYsMCwwLDAsMC0uMDkuMjQuMjQsMCwwLDAsMC0uMTNsLS4xLS4xNGExLjMsMS4zLDAsMCwxLS4xLS4xNS4yMy4yMywwLDAsMSwwLS4xNS41NC41NCwwLDAsMSwwLS4yMS44LjgsMCwwLDEsLjEzLS4xOS42NS42NSwwLDAsMSwuMTgtLjE1LjM5LjM5LDAsMCwxLC4yLS4wNi4xOC4xOCwwLDAsMSwuMTMsMEEuMTguMTgsMCwwLDEsNjMuMTMsNzEuNTdaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNjMuNzQsNzMuMjJhLjYuNiwwLDAsMS0uMjUsMCwuMjguMjgsMCwwLDEtLjEzLS4xMS4zOC4zOCwwLDAsMSwwLS4xOSwxLjc3LDEuNzcsMCwwLDEsMC0uMjR2LS4yMWMwLS4wNywwLS4xNSwwLS4yM2gtLjA4YS4yMS4yMSwwLDAsMS0uMTIsMCwuMTEuMTEsMCwwLDEsMC0uMXMwLDAsMC0uMDdhLjIyLjIyLDAsMCwxLC4wNy0uMDZsLjEsMCwuMTEsMGEuNzEuNzEsMCwwLDEsMC0uMTQuMzIuMzIsMCwwLDEsMC0uMTQuMi4yLDAsMCwxLC4wNi0uMTEuMTQuMTQsMCwwLDEsLjEtLjA1bC4wNywwLDAsMGEuMjYuMjYsMCwwLDEsMCwuMDguMTkuMTksMCwwLDEsMCwuMDguMzEuMzEsMCwwLDEsMCwuMDkuNTIuNTIsMCwwLDEsMCwuMTFoLjE2bC4wNywwczAsMCwuMDYsMCwwLDAsMCwuMDZhLjExLjExLDAsMCwxLDAsLjA3bC0uMDgsMC0uMTEsMC0uMSwwYTEuMTEsMS4xMSwwLDAsMCwwLC4xN3MwLC4xLDAsLjE1LDAsMCwwLC4wOHYuMTVhLjE5LjE5LDAsMCwwLDAsLjA3LjA5LjA5LDAsMCwwLDAsLjA2LjExLjExLDAsMCwwLC4wOCwwaC4xM2EuMS4xLDAsMCwxLC4wOSwwLC4xNS4xNSwwLDAsMSwwLC4xLjExLjExLDAsMCwxLDAsLjA4LjIuMiwwLDAsMS0uMDcuMDZsLS4xLDBaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNjUsNzIuODJ2LjFhLjUxLjUxLDAsMCwxLDAsLjEzLjM3LjM3LDAsMCwxLS4wNS4xMS4xLjEsMCwwLDEtLjA5LDAsLjE0LjE0LDAsMCwxLS4xMywwLC4yLjIsMCwwLDEsMC0uMTMuNjkuNjksMCwwLDEtLjE3LjEuNTcuNTcsMCwwLDEtLjE4LDAsLjI3LjI3LDAsMCwxLS4xMiwwTDY0LjEyLDczYS40MS40MSwwLDAsMS0uMDctLjExLjI4LjI4LDAsMCwxLDAtLjMxLjczLjczLDAsMCwxLC4xNi0uMTQuNzIuNzIsMCwwLDEsLjItLjA5bC4yLDB2MGEuMTUuMTUsMCwwLDAsMC0uMTEuMTQuMTQsMCwwLDAtLjExLDBsLS4wOSwwLS4wOCwwLS4wNywwYS4xMi4xMiwwLDAsMS0uMDgsMCwuMTYuMTYsMCwwLDEtLjA5LDAsLjEuMSwwLDAsMSwwLS4wOC4yLjIsMCwwLDEsMC0uMTMuMzUuMzUsMCwwLDEsLjExLS4xLjM3LjM3LDAsMCwxLC4xNC0uMDcuNDQuNDQsMCwwLDEsLjE1LDBsLjEyLDAsLjExLDBhLjM5LjM5LDAsMCwxLC4xLjA4LjM2LjM2LDAsMCwxLC4wNy4xLjg3Ljg3LDAsMCwxLC4wNy4xN2MwLC4wNywwLC4xMywwLC4xOXMwLC4xMywwLC4yWm0tLjM2LS4wN1Y3Mi42aDBsLS4wOCwwLS4wOCwwLS4wNy4wNmEuMDkuMDksMCwwLDAsMCwuMDYuMDUuMDUsMCwwLDAsMCwwaDBhLjE5LjE5LDAsMCwwLC4xLDBaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNjUuOTQsNzIuMjloMGwwLDAsMCwwaDBsLS4wOCwwLS4wNy4wNiwwLC4wN2EuMTYuMTYsMCwwLDAsMCwuMDlzMCwwLDAsLjA4YS40MS40MSwwLDAsMCwwLC4xMnYuMjFzMCwwLDAsLjA5bDAsLjA5LDAsLjA3YS4xMS4xMSwwLDAsMS0uMDgsMGwtLjA3LDAsMC0uMDZhLjM2LjM2LDAsMCwxLDAtLjA5LjM2LjM2LDAsMCwwLDAtLjEuNDEuNDEsMCwwLDAsMC0uMTF2LS4yNWMwLS4wNiwwLS4xMSwwLS4xNnMwLS4xMSwwLS4xNmEuNDUuNDUsMCwwLDEsMC0uMTEuMzYuMzYsMCwwLDEsMC0uMTEuMTUuMTUsMCwwLDEsLjA2LS4wOS4xNC4xNCwwLDAsMSwuMTEsMCwuMDcuMDcsMCwwLDEsLjA2LDAsLjEuMSwwLDAsMSwwLC4wNi4xOS4xOSwwLDAsMSwwLC4wN3MwLDAsMCwuMDhhLjQ0LjQ0LDAsMCwxLC4xMi0uMTUuMjkuMjksMCwwLDEsLjE3LS4wNmguMTFMNjYsNzJhLjI3LjI3LDAsMCwxLC4wOC4wN2wwLC4xMWEuMTIuMTIsMCwwLDEsMCwuMTFBLjE4LjE4LDAsMCwxLDY1Ljk0LDcyLjI5WiIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTY2LjY2LDczLjJhLjQ1LjQ1LDAsMCwxLS4yNSwwLC4yNC4yNCwwLDAsMS0uMTMtLjExLjQ3LjQ3LDAsMCwxLS4wNi0uMTljMC0uMDcsMC0uMTUsMC0uMjRzMC0uMTQsMC0uMjFhMS44LDEuOCwwLDAsMSwwLS4yMmgtLjA4YS4yMS4yMSwwLDAsMS0uMTIsMCwuMS4xLDAsMCwxLS4wNi0uMUEuMTEuMTEsMCwwLDEsNjYsNzJsLjA4LDAsLjEsMCwuMSwwczAtLjA5LDAtLjE0bDAtLjE0YS4zLjMsMCwwLDEsLjA3LS4xMS4xMi4xMiwwLDAsMSwuMSwwbC4wNiwwLDAsLjA2LDAsLjA3czAsMCwwLC4wOGEuMjguMjgsMCwwLDEsMCwuMDkuNTIuNTIsMCwwLDEsMCwuMTFoLjE1bC4wOCwwLC4wNiwwYS4wOC4wOCwwLDAsMSwwLC4wNi4wOS4wOSwwLDAsMSwwLC4wN2wtLjA4LjA1LS4xMSwwLS4xLDBhMS4xMSwxLjExLDAsMCwwLDAsLjE3Ljc2Ljc2LDAsMCwwLDAsLjE1LjI1LjI1LDAsMCwwLDAsLjA4di4xNWEuMTQuMTQsMCwwLDAsMCwuMDcuMS4xLDAsMCwwLDAsLjA3bC4wOCwwaC4xM2EuMS4xLDAsMCwxLC4wOSwwLC4zLjMsMCwwLDEsMCwuMS4xMS4xMSwwLDAsMSwwLC4wOC4xMS4xMSwwLDAsMS0uMDcuMDZsLS4wOSwwWiIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTY4LjQ4LDcyLjcxYS4zLjMsMCwwLDEsMCwuMTUuNDkuNDksMCwwLDEtLjEyLjEzbC0uMTYuMWEuNC40LDAsMCwxLS4xNSwwLC4zNy4zNywwLDAsMS0uMjEtLjA2LjM4LjM4LDAsMCwxLS4xNi0uMTUuOTMuOTMsMCwwLDEtLjEtLjIuNzYuNzYsMCwwLDEsMC0uMjEsMSwxLDAsMCwxLDAtLjI0Ljg1Ljg1LDAsMCwxLC4wOS0uMjQuOTMuOTMsMCwwLDEsLjE2LS4xOC40LjQsMCwwLDEsLjI0LS4wNy4zMi4zMiwwLDAsMSwuMTQsMCwuMzUuMzUsMCwwLDEsLjEyLjA3LjMxLjMxLDAsMCwxLC4wOS4xMS40LjQsMCwwLDEsMCwuMTUuNDUuNDUsMCwwLDEsMCwuMi42MS42MSwwLDAsMS0uMTIuMTZsLS4xNy4xMWEuNDguNDgsMCwwLDEtLjIsMCwuMTkuMTksMCwwLDAsMCwuMS4yLjIsMCwwLDAsLjExLDAsLjE2LjE2LDAsMCwwLC4wOSwwbC4wOCwwLC4wOC0uMDUuMDgsMGEuMTMuMTMsMCwwLDEsLjA4LDBBLjEuMSwwLDAsMSw2OC40OCw3Mi43MVptLS4zNy0uNTRhLjE0LjE0LDAsMCwwLDAtLjA2czAsMCwwLDBhLjExLjExLDAsMCwwLS4wOCwwbC0uMDYuMDcsMCwuMDhhLjI1LjI1LDAsMCwwLDAsLjA4aC4wN2wuMDgsMCwuMDcsMEEuMTEuMTEsMCwwLDAsNjguMTEsNzIuMTdaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNjkuNTIsNzIuNzl2LjExczAsLjA4LDAsLjEyYS4zNy4zNywwLDAsMSwwLC4xMS4xMi4xMiwwLDAsMS0uMSwwLC4xMy4xMywwLDAsMS0uMTIsMCwuMTkuMTksMCwwLDEsMC0uMTNsLS4xNi4xYS41Ny41NywwLDAsMS0uMTgsMCwuMjguMjgsMCwwLDEtLjEzLDAsLjI1LjI1LDAsMCwxLS4xLS4wOC4yNi4yNiwwLDAsMS0uMDctLjExLjI3LjI3LDAsMCwxLDAtLjEyLjMzLjMzLDAsMCwxLC4wNi0uMTkuNzkuNzksMCwwLDEsLjE3LS4xNC43Mi43MiwwLDAsMSwuMi0uMDlsLjE5LDB2MGEuMjEuMjEsMCwwLDAsMC0uMTEuMTQuMTQsMCwwLDAtLjExLDBsLS4xLDAtLjA3LDAtLjA3LDAtLjA5LDBhLjExLjExLDAsMCwxLS4wOCwwLC4xNC4xNCwwLDAsMSwwLS4wOS4xNy4xNywwLDAsMSwwLS4xMy4yNy4yNywwLDAsMSwuMTEtLjEuNjEuNjEsMCwwLDEsLjE0LS4wN2wuMTQsMGguMTJhLjMxLjMxLDAsMCwxLC4xMi4wNS4zLjMsMCwwLDEsLjEuMDcuMzYuMzYsMCwwLDEsLjA3LjEuODUuODUsMCwwLDEsLjA2LjE3LDEuNDIsMS40MiwwLDAsMSwwLC4yLDEuMjMsMS4yMywwLDAsMSwwLC4xOUExLjI4LDEuMjgsMCwwLDEsNjkuNTIsNzIuNzlabS0uMzYtLjA3di0uMTVoLS4wOWEuMi4yLDAsMCwwLS4wOCwwbC0uMDcuMDZhLjA5LjA5LDAsMCwwLDAsLjA3LjA1LjA1LDAsMCwwLDAsMEg2OWwuMSwwWiIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTcwLjQzLDcyLjI2aC0uMDZsMCwwLDAsMGgtLjA1bC0uMDgsMC0uMDYuMDYsMCwuMDcsMCwuMDlhLjMyLjMyLDAsMCwxLDAsLjA4di4yNGEuMjIuMjIsMCwwLDEsMCwuMDlBLjMxLjMxLDAsMCwxLDcwLDczYS4yOS4yOSwwLDAsMSwwLC4wOWwwLC4wN2EuMTEuMTEsMCwwLDEtLjA4LDBsLS4wNywwLDAtLjA2LDAtLjA5czAtLjA2LDAtLjEsMC0uMDcsMC0uMTF2LS4xYS4yOC4yOCwwLDAsMSwwLS4wOXYtLjA2YTE4ODc1MDU2OTE0NTAuNTIsMTg4NzUwNTY5MTQ1MC41MiwwLDAsMCwwLS4zMnYtLjExYS4zNS4zNSwwLDAsMSwwLS4xMS4xNS4xNSwwLDAsMSwuMDYtLjA5LjE1LjE1LDAsMCwxLC4xLDAsLjA5LjA5LDAsMCwxLC4wNywwLC4wOS4wOSwwLDAsMSwwLC4wNnMwLDAsMCwuMDdhLjI1LjI1LDAsMCwxLDAsLjA4LDEsMSwwLDAsMSwuMTItLjE1LjQ4LjQ4LDAsMCwxLC4xOC0uMDZoLjFsLjEsMGEuMjcuMjcsMCwwLDEsLjA3LjA4LjE3LjE3LDAsMCwxLDAsLjEuMS4xLDAsMCwxLDAsLjExQS4xNS4xNSwwLDAsMSw3MC40Myw3Mi4yNloiLz48cGF0aCBjbGFzcz0iY2xzLTYiIGQ9Ik03MSw3MS43NFY3MmEyLDIsMCwwLDAsMCwuMjVjMCwuMSwwLC4yMSwwLC4zMXMwLC4yMiwwLC4zM1Y3M3MwLC4wNiwwLC4wOWEuMTguMTgsMCwwLDEsMCwuMDcuMTYuMTYsMCwwLDEtLjA5LDAsLjE0LjE0LDAsMCwxLS4xLS4wNS40NS40NSwwLDAsMS0uMDYtLjE0czAtLjExLDAtLjE4YTEuMzcsMS4zNywwLDAsMSwwLS4xOSwxLjIxLDEuMjEsMCwwLDEsMC0uMTguNTcuNTcsMCwwLDEsMC0uMTJ2LS4xMnMwLS4xMSwwLS4xN2EuNjkuNjksMCwwLDEsMC0uMi44NC44NCwwLDAsMSwwLS4xNy4zMi4zMiwwLDAsMSwuMDctLjEzLjExLjExLDAsMCwxLC4xLDAsLjA2LjA2LDAsMCwxLC4wOCwwLC4xNS4xNSwwLDAsMSwwLC4wOHMwLC4wNiwwLC4wOVoiLz48cGF0aCBjbGFzcz0iY2xzLTYiIGQ9Ik03MS42LDcyLjI5di4wN2EuMTMuMTMsMCwwLDEsMCwuMDZ2LjI0czAsLjEsMCwuMTVhLjU3LjU3LDAsMCwxLDAsLjE0LjE3LjE3LDAsMCwxLS4wNi4xLjEzLjEzLDAsMCwxLS4wOSwwLC4wOC4wOCwwLDAsMS0uMDcsMCwuMTkuMTksMCwwLDEsMC0uMDlsMC0uMTNzMC0uMDksMC0uMTNhLjYyLjYyLDAsMCwxLDAtLjEzVjcyLjRhLjcxLjcxLDAsMCwxLDAtLjE0LjkyLjkyLDAsMCwxLDAtLjE2LjU3LjU3LDAsMCwxLDAtLjE0LjIuMiwwLDAsMSwuMDYtLjExLjEzLjEzLDAsMCwxLC4wOSwwLC4xMi4xMiwwLDAsMSwuMS4wNi41Ny41NywwLDAsMSwwLC4xNCwxLDEsMCwwLDEsMCwuMTZDNzEuNTksNzIuMjMsNzEuNiw3Mi4yNiw3MS42LDcyLjI5Wm0wLS43NmEuMDcuMDcsMCwwLDEsMCwwczAsMCwwLDBsLS4wNiwwaDBsLS4wOCwwYS4xLjEsMCwwLDEsMC0uMDcuMDguMDgsMCwwLDEsMC0uMDZsMCwwLC4wNiwwaC4wNmwuMDgsMEEuMDguMDgsMCwwLDEsNzEuNTcsNzEuNTNaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNzIuNyw3Mi42OWEuMy4zLDAsMCwxLDAsLjE1LjQ5LjQ5LDAsMCwxLS4xMi4xMy41MS41MSwwLDAsMS0uMTYuMDkuNDIuNDIsMCwwLDEtLjE1LDBBLjM3LjM3LDAsMCwxLDcyLDczYS43NS43NSwwLDAsMS0uMTYtLjE1LjY3LjY3LDAsMCwxLS4wOS0uMjEuNTIuNTIsMCwwLDEsMC0uMjEsMSwxLDAsMCwxLDAtLjI0LjcyLjcyLDAsMCwxLC4xLS4yNC41NS41NSwwLDAsMSwuMTYtLjE4LjM1LjM1LDAsMCwxLC4yMy0uMDdsLjE0LDBhLjU3LjU3LDAsMCwxLC4xMy4wOC4zMS4zMSwwLDAsMSwuMDguMTEuMzIuMzIsMCwwLDEsMCwuMTQuNDUuNDUsMCwwLDEsMCwuMi40OC40OCwwLDAsMS0uMTIuMTYuNjIuNjIsMCwwLDEtLjE3LjExLjY1LjY1LDAsMCwxLS4yLDAsLjE1LjE1LDAsMCwwLC4wNi4wOS4xNy4xNywwLDAsMCwuMSwwbC4wOSwwLC4wOCwwLC4wOC0uMDYuMDgsMGEuMTEuMTEsMCwwLDEsLjA4LDBBLjEyLjEyLDAsMCwxLDcyLjcsNzIuNjlabS0uMzctLjU1YS4xNC4xNCwwLDAsMCwwLS4wNiwwLDAsMCwwLDAsMCwwbC0uMDgsMGEuMTguMTgsMCwwLDAtLjA1LjA3LjMuMywwLDAsMCwwLC4wOC4yOC4yOCwwLDAsMCwwLC4wOWwuMDcsMCwuMDksMCwuMDYtLjA1QS4wOS4wOSwwLDAsMCw3Mi4zMyw3Mi4xNFoiLz48cGF0aCBjbGFzcz0iY2xzLTYiIGQ9Ik03My41Niw3Mi4yNGgwbC0uMDUsMCwwLDBoMGwtLjA4LDBhLjE3LjE3LDAsMCwwLS4wNi4wNi4yMi4yMiwwLDAsMCwwLC4wOC4xMS4xMSwwLDAsMCwwLC4wOHMwLDAsMCwuMDgsMCwuMDcsMCwuMTJ2LjIxczAsLjA1LDAsLjA5bDAsLjA5YS4xOC4xOCwwLDAsMSwwLC4wNy4xMS4xMSwwLDAsMS0uMDgsMGwtLjA3LDAsMC0uMDZhLjE2LjE2LDAsMCwxLDAtLjA5LjMuMywwLDAsMSwwLS4xczAtLjA3LDAtLjExVjcyLjVzMC0uMTEsMC0uMTYsMC0uMTEsMC0uMTZhLjQ1LjQ1LDAsMCwxLDAtLjExLjM2LjM2LDAsMCwxLDAtLjExLjE1LjE1LDAsMCwxLC4wNi0uMDkuMTguMTgsMCwwLDEsLjExLDAsLjA3LjA3LDAsMCwxLC4wNiwwLC4xLjEsMCwwLDEsMCwuMDYuMTkuMTksMCwwLDEsMCwuMDdzMCwuMDUsMCwuMDhhLjQ0LjQ0LDAsMCwxLC4xMi0uMTUuMzguMzgsMCwwLDEsLjE3LS4wNmguMTFsLjA5LDBhLjMuMywwLDAsMSwuMDguMDguMTcuMTcsMCwwLDEsMCwuMS4xMi4xMiwwLDAsMSwwLC4xMUEuMTcuMTcsMCwwLDEsNzMuNTYsNzIuMjRaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNjUuMzMsNzUuNTd2LjExYS41LjUsMCwwLDEsMCwuMTIuMzYuMzYsMCwwLDEsMCwuMTEuMTQuMTQsMCwwLDEtLjEsMEEuMTYuMTYsMCwwLDEsNjUsNzUuOWEuMTguMTgsMCwwLDEsMC0uMTNsLS4xNi4xYS41OC41OCwwLDAsMS0uMTksMCwuMTkuMTksMCwwLDEtLjEyLDAsLjI1LjI1LDAsMCwxLS4xLS4wOC40NC40NCwwLDAsMS0uMDgtLjExLjUuNSwwLDAsMSwwLS4xMi4zMy4zMywwLDAsMSwuMDYtLjE5LDEuMDcsMS4wNywwLDAsMSwuMTYtLjE0LDEuODksMS44OSwwLDAsMSwuMjEtLjA5LjcyLjcyLDAsMCwxLC4xOSwwdjBhLjE2LjE2LDAsMCwwLDAtLjEyLjE1LjE1LDAsMCwwLS4xLDBsLS4xLDAtLjA4LDBhLjE4LjE4LDAsMCwxLS4wNy4wNWwtLjA4LDBhLjExLjExLDAsMCwxLS4wOCwwLC4wOS4wOSwwLDAsMSwwLS4wOC4yNC4yNCwwLDAsMSwwLS4xNC4zMi4zMiwwLDAsMSwuMS0uMWwuMTUtLjA3LjE0LDBoLjEybC4xMi4wNS4wOS4wN2EuMjMuMjMsMCwwLDEsLjA3LjEsMSwxLDAsMCwxLC4wNy4xOCwxLjA2LDEuMDYsMCwwLDEsMCwuMTksMS4yMywxLjIzLDAsMCwxLDAsLjE5Wk02NSw3NS41di0uMTVoLS4wOWwtLjA5LDBzLS4wNSwwLS4wNi4wNmEuMDkuMDksMCwwLDAsMCwuMDcuMDUuMDUsMCwwLDAsMCwwaDBhLjIzLjIzLDAsMCwwLC4xMSwwQS4zMS4zMSwwLDAsMCw2NSw3NS41WiIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTY2LjMsNzV2MGEuMjQuMjQsMCwwLDEtLjA2LjA4LjEzLjEzLDAsMCwxLS4xLDBBLjEyLjEyLDAsMCwxLDY2LDc1LjFzMCwwLDAsMFY3NXMwLDAsMCwwLDAsMCwwLDAsMCwwLS4wOCwwbC0uMDYuMTIsMCwuMTNhLjU3LjU3LDAsMCwwLDAsLjEydi4wOHMwLC4wNiwwLC4wOWEuMi4yLDAsMCwwLDAsLjA4LjA2LjA2LDAsMCwwLC4wNiwwbC4wNywwLC4wNi0uMDYuMDctLjA2YS4xMS4xMSwwLDAsMSwuMDgsMHMuMDYsMCwuMDksMGEuMTIuMTIsMCwwLDEsMCwuMDkuMjUuMjUsMCwwLDEsMCwuMTQuNTIuNTIsMCwwLDEtLjEuMTEuNDYuNDYsMCwwLDEtLjEzLjA4LjQuNCwwLDAsMS0uMTUsMCwuMzQuMzQsMCwwLDEtLjItLjA2LjUuNSwwLDAsMS0uMTQtLjE1LjY4LjY4LDAsMCwxLS4wNy0uMi44OC44OCwwLDAsMSwwLS4yMSwxLjEzLDEuMTMsMCwwLDEsMC0uMjUuNzcuNzcsMCwwLDEsLjEtLjI1LjYuNiwwLDAsMSwuMTYtLjE5LjQxLjQxLDAsMCwxLC4yNS0uMDguMjYuMjYsMCwwLDEsLjE1LDAsLjI0LjI0LDAsMCwxLC4xLjEuNjEuNjEsMCwwLDEsLjA3LjE0Ljc3Ljc3LDAsMCwxLDAsLjE1djBaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNjcuMzgsNzUuNTZ2LjFhLjUxLjUxLDAsMCwxLDAsLjEzLjM3LjM3LDAsMCwxLDAsLjExLjEuMSwwLDAsMS0uMDksMCwuMTQuMTQsMCwwLDEtLjEzLDAsLjIxLjIxLDAsMCwxLDAtLjEzLjYyLjYyLDAsMCwxLS4xNi4xLjU3LjU3LDAsMCwxLS4xOCwwLC4yOC4yOCwwLDAsMS0uMTMsMGwtLjEtLjA4YS40MS40MSwwLDAsMS0uMDctLjExLjI4LjI4LDAsMCwxLDAtLjMxLjU2LjU2LDAsMCwxLC4xNi0uMTQuNzIuNzIsMCwwLDEsLjItLjA5bC4yLDB2MGEuMjEuMjEsMCwwLDAsMC0uMTEuMTQuMTQsMCwwLDAtLjExLDBsLS4xLDAtLjA3LDAtLjA3LDBoLS4wOGEuMTQuMTQsMCwwLDEtLjA5LDAsLjEuMSwwLDAsMSwwLS4wOC4yLjIsMCwwLDEsMC0uMTMuMzUuMzUsMCwwLDEsLjExLS4xLjYxLjYxLDAsMCwxLC4xNC0uMDcuMzYuMzYsMCwwLDEsLjE0LDBINjdsLjExLDBhLjM5LjM5LDAsMCwxLC4xLjA4LjM2LjM2LDAsMCwxLC4wNy4xLjg3Ljg3LDAsMCwxLC4wNy4xNywxLjQ4LDEuNDgsMCwwLDEsMCwuMTksMS4zNiwxLjM2LDAsMCwxLDAsLjJBMS4yMSwxLjIxLDAsMCwxLDY3LjM4LDc1LjU2Wk02Nyw3NS40OXYtLjE1aDBsLS4wNywwLS4wOCwwLS4wNy4wNmEuMDkuMDksMCwwLDAsMCwuMDYuMDUuMDUsMCwwLDAsMCwwaDBsLjEsMFoiLz48cGF0aCBjbGFzcz0iY2xzLTYiIGQ9Ik02OC40Nyw3NC4zOWMwLC4xMSwwLC4yMiwwLC4zM3MwLC4yMSwwLC4zMiwwLC4xOCwwLC4yN2EyLjE3LDIuMTcsMCwwLDEsMCwuMjZ2LjA4czAsLjA3LDAsLjFhLjU5LjU5LDAsMCwxLDAsLjA4LjEyLjEyLDAsMCwxLS4wOCwwLC4xMy4xMywwLDAsMS0uMTEtLjA1LjI3LjI3LDAsMCwxLS4wNi0uMTIuNDEuNDEsMCwwLDEtLjEyLjE0LjMuMywwLDAsMS0uMTguMDYuMjMuMjMsMCwwLDEtLjE3LS4wNy41Mi41MiwwLDAsMS0uMTItLjE3LjcuNywwLDAsMS0uMDgtLjIsMS41NCwxLjU0LDAsMCwxLDAtLjE5di0uMTNsMC0uMTRhLjgzLjgzLDAsMCwxLDAtLjE1LjM1LjM1LDAsMCwxLC4wNy0uMTIuNDcuNDcsMCwwLDEsLjEtLjEuMjUuMjUsMCwwLDEsLjEzLDAsLjMuMywwLDAsMSwuMTUuMDUuMjkuMjksMCwwLDEsLjExLjExbDAtLjM1czAtLjA3LDAtLjFhLjM2LjM2LDAsMCwxLDAtLjExLjE5LjE5LDAsMCwxLDAtLjA5LjEuMSwwLDAsMSwuMDksMCwuMTguMTgsMCwwLDEsLjExLDAsLjIyLjIyLDAsMCwxLDAsLjA4LjQzLjQzLDAsMCwxLDAsLjExWm0tLjM2LDF2LS4ybDAtLjA3LDAtLjA2YS4xMi4xMiwwLDAsMCwwLDBsLS4wNywwYS4wOS4wOSwwLDAsMC0uMDcsMCwuMTYuMTYsMCwwLDAsMCwuMDYuMTUuMTUsMCwwLDAsMCwuMDcuMi4yLDAsMCwwLDAsLjA3LjI4LjI4LDAsMCwwLDAsLjA4czAsLjA3LDAsLjExYS4zNi4zNiwwLDAsMCwwLC4wOS4wNy4wNywwLDAsMCwuMDYsMEg2OGwwLDBzMCwwLDAsMCwwLDAsMCwwWiIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTY5LjU3LDc1LjQ2YS4zLjMsMCwwLDEsMCwuMTUuNDkuNDksMCwwLDEtLjEyLjEzLjUxLjUxLDAsMCwxLS4xNi4wOS4yOC4yOCwwLDAsMS0uMTUsMCwuMzcuMzcsMCwwLDEtLjIxLS4wNi43NS43NSwwLDAsMS0uMTYtLjE1LjcyLjcyLDAsMCwxLS4wOS0uMi41Ny41NywwLDAsMSwwLS4yMiwxLjEyLDEuMTIsMCwwLDEsMC0uMjQuNjcuNjcsMCwwLDEsLjEtLjIzLjQ2LjQ2LDAsMCwxLC4xNi0uMTguMzYuMzYsMCwwLDEsLjIzLS4wOC4zMi4zMiwwLDAsMSwuMTQsMGwuMTMuMDdhLjQ0LjQ0LDAsMCwxLC4wOC4xMS4zNy4zNywwLDAsMSwwLC4xNS40OC40OCwwLDAsMSwwLC4yLjYxLjYxLDAsMCwxLS4xMi4xNi41OS41OSwwLDAsMS0uMTcuMS40Ni40NiwwLDAsMS0uMiwwLC4xNC4xNCwwLDAsMCwuMDYuMS4xMi4xMiwwLDAsMCwuMSwwLC4xNS4xNSwwLDAsMCwuMDksMGwuMDgsMCwuMDgtLjA1LjA4LDBhLjExLjExLDAsMCwxLC4wOCwwQS4xLjEsMCwwLDEsNjkuNTcsNzUuNDZabS0uMzctLjU1LDAtLjA2czAsMCwwLDBhLjEyLjEyLDAsMCwwLS4wOSwwbDAsLjA2QS4zNi4zNiwwLDAsMCw2OSw3NWEuMjUuMjUsMCwwLDAsMCwuMDhsLjA3LDBhLjE2LjE2LDAsMCwwLC4wOSwwbC4wNiwwQS4wOS4wOSwwLDAsMCw2OS4yLDc0LjkxWiIvPjxwYXRoIGNsYXNzPSJjbHMtNiIgZD0iTTcxLDc1LjExdi4xMmEuNzYuNzYsMCwwLDEsMCwuMTUsMS4wOSwxLjA5LDAsMCwxLDAsLjE4czAsLjExLDAsLjE1YS42Ny42NywwLDAsMS0uMDYuMTIuMTIuMTIsMCwwLDEtLjA5LDAsLjA4LjA4LDAsMCwxLS4wOCwwLC4zLjMsMCwwLDEsMC0uMXMwLS4wNywwLS4xMXYtLjI5YTEuMjcsMS4yNywwLDAsMCwwLS4ydjBhLjA3LjA3LDAsMCwwLDAsMCwuMTMuMTMsMCwwLDAsMC0uMDZsMCwwYS4xLjEsMCwwLDAtLjA3LDAsLjY5LjY5LDAsMCwxLDAsLjFzMCwuMDgsMCwuMTEsMCwuMDcsMCwuMDh2LjA5czAsLjA4LDAsLjEzYS42OC42OCwwLDAsMSwwLC4xNGwwLC4xNGEuMjYuMjYsMCwwLDEsMCwuMDkuMDguMDgsMCwwLDEtLjA3LDAsLjA4LjA4LDAsMCwxLS4wOCwwLC4xOC4xOCwwLDAsMSwwLS4xMS41LjUsMCwwLDEsMC0uMTJzMC0uMDgsMC0uMWEuMjIuMjIsMCwwLDEsMC0uMDh2LS4xMmEuMjIuMjIsMCwwLDAsMC0uMDh2LS4wOXMwLS4wNiwwLS4wOSwwLDAsMC0uMDZsMCwwYS4wNy4wNywwLDAsMC0uMDYsMCwuMzkuMzksMCwwLDAsMCwuMDlsMCwuMXMwLDAsMCwuMDdoMGExLjQ5LDEuNDksMCwwLDAsMCwuMjEsMS40OCwxLjQ4LDAsMCwxLDAsLjIxLjE3LjE3LDAsMCwxLDAsLjEyLjEzLjEzLDAsMCwxLS4xMSwwLC4wOS4wOSwwLDAsMS0uMDgsMCwuMTcuMTcsMCwwLDEtLjA2LS4xLjY1LjY1LDAsMCwxLDAtLjEzYzAtLjA2LDAtLjEsMC0uMTVhLjcxLjcxLDAsMCwxLDAtLjE0di0uMThhLjY2LjY2LDAsMCwxLDAtLjE0LjgxLjgxLDAsMCwxLDAtLjE2LjMyLjMyLDAsMCwxLDAtLjE0LjI4LjI4LDAsMCwxLDAtLjExLjA5LjA5LDAsMCwxLC4wOCwwLC4xNy4xNywwLDAsMSwuMSwwLC4xMy4xMywwLDAsMSwwLC4wOXYwbC4wNi0uMDcuMDgtLjA3LjA5LDAsLjA5LDBhLjExLjExLDAsMCwxLC4wOCwwLC4xMy4xMywwLDAsMSwuMDcuMDZsMCwuMDgsMCwuMDhhLjIyLjIyLDAsMCwxLDAtLjA4LjI3LjI3LDAsMCwxLC4wNy0uMDhsLjA4LDAsLjEsMGEuMTEuMTEsMCwwLDEsLjA4LDAsLjM1LjM1LDAsMCwxLC4wNi4wOS4zNC4zNCwwLDAsMSwwLC4xMnMwLC4wOCwwLC4xM0EuNDkuNDksMCwwLDEsNzEsNzVTNzEsNzUuMDksNzEsNzUuMTFaIi8+PHBhdGggY2xhc3M9ImNscy02IiBkPSJNNzEuNjYsNzYuNWEuMjUuMjUsMCwwLDEtLjEyLDBsLS4xMywwYS4yNy4yNywwLDAsMS0uMS0uMDguMTQuMTQsMCwwLDEsMC0uMXMwLDAsMC0uMDVsMCwwLDAsMGguMDlsLjA2LDAsMCwwaC4wNmEuMTMuMTMsMCwwLDAsLjEsMCwuMjYuMjYsMCwwLDAsLjA3LS4xLjU4LjU4LDAsMCwwLDAtLjE0LjU5LjU5LDAsMCwwLDAtLjE0Ljc4Ljc4LDAsMCwwLDAtLjE0LjM0LjM0LDAsMCwxLDAtLjExLDEsMSwwLDAsMS0uMTYuMTguMjUuMjUsMCwwLDEtLjE5LjA3LjMzLjMzLDAsMCwxLS4xNSwwLC41Mi41MiwwLDAsMS0uMTEtLjEuNTQuNTQsMCwwLDEtLjA3LS4xMy43NS43NSwwLDAsMSwwLS4xNnMwLS4xLDAtLjE2di0uMTRzMC0uMDcsMC0uMTNsMC0uMTVhLjQuNCwwLDAsMSwuMDctLjEzLjEuMSwwLDAsMSwuMSwwLC4wOC4wOCwwLDAsMSwuMDcsMCwuNTYuNTYsMCwwLDEsMCwuMDguNDMuNDMsMCwwLDEsMCwuMTIuNDkuNDksMCwwLDEsMCwuMTJ2LjE5YS4xNy4xNywwLDAsMCwwLC4wNy4xNS4xNSwwLDAsMCwwLC4wN2wwLDAsLjA4LDBhLjE3LjE3LDAsMCwwLC4xLDAsLjIyLjIyLDAsMCwwLDAtLjA4LjI5LjI5LDAsMCwwLDAtLjA5di0uMjdzMC0uMDYsMC0uMDlhLjY0LjY0LDAsMCwxLDAtLjA5bDAtLjA3LjA3LDBhLjEzLjEzLDAsMCwxLC4xLDAsLjM1LjM1LDAsMCwxLC4wNy4xMi41NC41NCwwLDAsMSwwLC4xNSwxLDEsMCwwLDEsMCwuMTcuODYuODYsMCwwLDEsMCwuMTUuNTcuNTcsMCwwLDEsMCwuMTIsMS42MiwxLjYyLDAsMCwxLDAsLjIxLDIuMjksMi4yOSwwLDAsMSwwLC4yNSwxLjI5LDEuMjksMCwwLDEtLjA2LjI1Ljg4Ljg4LDAsMCwxLS4xLjIyLjU0LjU0LDAsMCwxLS4xNS4xNUEuMzcuMzcsMCwwLDEsNzEuNjYsNzYuNVoiLz48cG9seWdvbiBjbGFzcz0iY2xzLTciIHBvaW50cz0iNDcuMDkgMzAuMDUgNDguNCAzMC45MSA0OS44NCAzMC4zMSA0OS40MyAzMS44MiA1MC40NCAzMy4wMSA0OC44OCAzMy4wOCA0OC4wNiAzNC40MSA0Ny41MSAzMi45NSA0NiAzMi41OSA0Ny4yMSAzMS42MSA0Ny4wOSAzMC4wNSIvPjxwb2x5Z29uIGNsYXNzPSJjbHMtOCIgcG9pbnRzPSI1NC4yNyAzOC40NCA1NC4yOCAzOS41NiA1NS4yMSA0MC4xOCA1NC4xNSA0MC41NCA1My44NCA0MS42MSA1My4xNyA0MC43MSA1Mi4wNSA0MC43NSA1Mi43IDM5Ljg0IDUyLjMyIDM4Ljc5IDUzLjM5IDM5LjEzIDU0LjI3IDM4LjQ0Ii8+PHBvbHlnb24gY2xhc3M9ImNscy05IiBwb2ludHM9Ijg3LjM0IDMzLjA1IDg4LjkgMzQuMzIgOTAuODMgMzMuNzYgOTAuMSAzNS42MyA5MS4yNCAzNy4zIDg5LjIzIDM3LjE5IDg4IDM4Ljc4IDg3LjQ4IDM2LjgzIDg1LjU5IDM2LjE1IDg3LjI4IDM1LjA2IDg3LjM0IDMzLjA1Ii8+PHBvbHlnb24gY2xhc3M9ImNscy04IiBwb2ludHM9Ijk0LjI4IDE5Ljc3IDk0LjQ0IDIxLjMzIDk1LjgxIDIyLjA3IDk0LjM4IDIyLjcgOTQuMDkgMjQuMjQgOTMuMDUgMjMuMDggOTEuNSAyMy4yOCA5Mi4yOCAyMS45MyA5MS42MiAyMC41MiA5My4xNCAyMC44NSA5NC4yOCAxOS43NyIvPjxwb2x5Z29uIGNsYXNzPSJjbHMtMTAiIHBvaW50cz0iMzkuMDIgOS45OSAzNy41MyAxMC40NyAzNy4wOSAxMS45NiAzNi4xNyAxMC43IDM0LjYyIDEwLjc0IDM1LjUzIDkuNDggMzUuMDIgOC4wMSAzNi41IDguNDkgMzcuNzMgNy41NCAzNy43MyA5LjEgMzkuMDIgOS45OSIvPjxnIGlkPSJHcm91cF8xMzUyOCIgZGF0YS1uYW1lPSJHcm91cCAxMzUyOCI+PGcgaWQ9IkVsbGlwc2VfNyIgZGF0YS1uYW1lPSJFbGxpcHNlIDciPjxjaXJjbGUgY2xhc3M9ImNscy0xMSIgY3g9Ijg1LjA2IiBjeT0iOS43NSIgcj0iOS43NSIvPjxjaXJjbGUgY2xhc3M9ImNscy0xMiIgY3g9Ijg1LjA2IiBjeT0iOS43NSIgcj0iOS43NSIvPjwvZz48cGF0aCBpZD0iSWNvbl9hd2Vzb21lLWNvZGUiIGRhdGEtbmFtZT0iSWNvbiBhd2Vzb21lLWNvZGUiIGNsYXNzPSJjbHMtNiIgZD0iTTg0LjE1LDE1LjQ4bC0xLjM3LS40YS4yNi4yNiwwLDAsMS0uMTgtLjMzaDBMODUuNjYsNC4yMUEuMjcuMjcsMCwwLDEsODYsNGgwbDEuMzcuNGEuMjcuMjcsMCwwLDEsLjE4LjMzaDBMODQuNDgsMTUuM2EuMjcuMjcsMCwwLDEtLjMzLjE4Wk04MS41OSwxM2wxLTFhLjI3LjI3LDAsMCwwLDAtLjM4aDBsLTItMS43OSwyLTEuNzlhLjI2LjI2LDAsMCwwLDAtLjM3aDBsLTEtMWEuMjYuMjYsMCwwLDAtLjM4LDBoMEw3OCw5LjU1YS4yNy4yNywwLDAsMCwwLC4zOGwwLDAsMy4yMywzYS4yOC4yOCwwLDAsMCwuMzgsMFptNy4zNCwwLDMuMjMtM2EuMjcuMjcsMCwwLDAsMC0uMzhoMGwtMy4yMy0zYS4yNy4yNywwLDAsMC0uMzgsMGwtMSwxYS4yOC4yOCwwLDAsMCwwLC4zOGgwbDIsMS43OS0yLDEuNzlhLjI4LjI4LDAsMCwwLDAsLjM4aDBsMSwxYS4yNy4yNywwLDAsMCwuMzgsMFoiLz48L2c+PGcgaWQ9Ikdyb3VwXzEzNTI3IiBkYXRhLW5hbWU9Ikdyb3VwIDEzNTI3Ij48ZyBpZD0iRWxsaXBzZV82IiBkYXRhLW5hbWU9IkVsbGlwc2UgNiI+PGNpcmNsZSBjbGFzcz0iY2xzLTMiIGN4PSI3MC44NiIgY3k9IjI4LjA4IiByPSI4LjEiLz48Y2lyY2xlIGNsYXNzPSJjbHMtMTIiIGN4PSI3MC44NiIgY3k9IjI4LjA4IiByPSI4LjEiLz48L2c+PHBhdGggaWQ9Ikljb25fYXdlc29tZS1ib29rLW9wZW4iIGRhdGEtbmFtZT0iSWNvbiBhd2Vzb21lLWJvb2stb3BlbiIgY2xhc3M9ImNscy02IiBkPSJNNzYuMjIsMjMuOTJhMTEuNCwxMS40LDAsMCwwLTQuNjkuODIuMzMuMzMsMCwwLDAtLjE2LjI2bC0uNDYsNy4yN2EuMzIuMzIsMCwwLDAsLjQ1LjMsMTIuMiwxMi4yLDAsMCwxLDQuNDMtLjY2LjYzLjYzLDAsMCwwLC42NC0uNThsLjQzLTYuNzVhLjY0LjY0LDAsMCwwLS42NC0uNjZabS01LjYyLjc3YTExLjIyLDExLjIyLDAsMCwwLTQuNTQtMS40MS42My42MywwLDAsMC0uNzEuNTdsLS40Myw2Ljc2YS42Mi42MiwwLDAsMCwuNTYuNjUsMTIuMDksMTIuMDksMCwwLDEsNC4zMSwxLjIxLjMyLjMyLDAsMCwwLC40OS0uMjRMNzAuNzMsMjVBLjI4LjI4LDAsMCwwLDcwLjYsMjQuNjlaIi8+PC9nPjxnIGlkPSJHcm91cF8xMzUyOSIgZGF0YS1uYW1lPSJHcm91cCAxMzUyOSI+PGcgaWQ9IkVsbGlwc2VfOCIgZGF0YS1uYW1lPSJFbGxpcHNlIDgiPjxjaXJjbGUgY2xhc3M9ImNscy0xMyIgY3g9IjUxLjc4IiBjeT0iMTYuMjkiIHI9IjguNTgiLz48Y2lyY2xlIGNsYXNzPSJjbHMtNyIgY3g9IjUxLjc4IiBjeT0iMTYuMjkiIHI9IjguNTgiLz48L2c+PHBhdGggaWQ9Ikljb25fYXdlc29tZS1yb2JvdCIgZGF0YS1uYW1lPSJJY29uIGF3ZXNvbWUtcm9ib3QiIGNsYXNzPSJjbHMtNiIgZD0iTTQ2LDEzLjM4bC0xLjE3LDIuMzNhLjY1LjY1LDAsMCwwLC4yOS44N2gwbC41OC4zLDEuNzUtMy41LS41OC0uMjlhLjY1LjY1LDAsMCwwLS44Ny4yOVptOS45LDEuMzItMi0xLC41OS0xLjE3YS42NS42NSwwLDAsMC0uMjktLjg3LjY2LjY2LDAsMCwwLS44OC4yOWwtLjU4LDEuMTYtMi0xYTEuNjQsMS42NCwwLDAsMC0yLjE5LjczaDBMNDYsMTcuNzVhMS4yOSwxLjI5LDAsMCwwLC41OCwxLjc1bDUuODIsMi45MWExLjI5LDEuMjksMCwwLDAsMS43NS0uNThsMi40OC00Ljk1YTEuNjIsMS42MiwwLDAsMC0uNzMtMi4xOFptLTYuNywzLjkzTDQ4LDE4bC4zLS41OCwxLjE2LjU4Wm0uNTEtMi40OGEuODIuODIsMCwwLDEsLjczLTEuNDYuODIuODIsMCwwLDEsLjM2LDEuMS44MS44MSwwLDAsMS0xLjA5LjM2Wm0xLjI0LDMuMzUtMS4xNy0uNTguMjktLjU4LDEuMTcuNThabTEuNzQuODgtMS4xNi0uNTkuMjktLjU4LDEuMTcuNThabS41MS0yLjQ4YS44Mi44MiwwLDEsMSwxLjEtLjM2LjgxLjgxLDAsMCwxLTEuMS4zNlptNC4xNi40NC0uNTktLjI5TDU1LDIxLjU0bC41OS4yOWEuNjMuNjMsMCwwLDAsLjg3LS4yOWgwbDEuMTctMi4zM2EuNjUuNjUsMCwwLDAtLjI5LS44N1oiLz48L2c+PHRleHQgY2xhc3M9ImNscy0xNCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxMTUuMDIpIj5TdGFydCBlYXJsaWVyPC90ZXh0PjwvZz48L2c+PC9zdmc+"/><div class="name">Start <span>Earlier</span> Academy</div></div>
+<button aria-expanded="false" aria-label="Toggle Menu" class="hamburger"><span></span><span></span><span></span></button><nav class="menu"><a href="#goals">أهدافنا</a><a href="#about">من نحن</a><a href="#curriculum">المناهج</a><a href="#certificates">الشهادات</a><a href="#outcomes">المخرجات</a><a href="#testimonials">آراء العملاء</a><a href="#pricing">الأسعار</a><a href="#faq">الأسئلة الشائعة</a><a href="#contact">تواصل</a><a class="btn" href="#contact" style="padding:8px 12px;border-radius:10px">سجّل الآن</a></nav>
+</div>
+</header>
+<section class="hero">
+<div aria-hidden="true" class="bg"></div>
+<div class="container wrapin">
+<div class="glass reveal" style="--d:.0s">
+<h1>عنوان هنا يكون بيشد الانتباه......................
+</h1>
+<p class="lead">مقال او كلام فرعي او شرح بسيط</p>
+<div class="cta"><a class="btn" href="#">جرّب الآن</a><a class="btn outline" href="#">اعرف أكثر</a></div>
+</div>
+</div>
+</section>
+<section class="section" id="goals">
+<div class="container">
+<div class="title">
+<h2 class="reveal">🎯 أهدافنا</h2>
+<p class="muted reveal" style="--d:.06s">رؤية واضحة......................................</p>
+</div>
+<style>
+.wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;perspective:1000px}
+.g{transition:.3s transform,.3s box-shadow;transform:rotateX(0) rotateY(0);box-shadow:0 10px 24px rgba(2,6,23,.06)}
+.g:hover{transform:translateY(-4px) rotateX(3deg) rotateY(-3deg);box-shadow:0 16px 32px rgba(2,6,23,.12)}
+@media(max-width:900px){.wrap{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wrap{grid-template-columns:1fr}}
+</style>
+<div class="wrap">
+<div class="g card reveal" style="--d:.12s"><h3>🧩 التفكير المنطقي</h3><p class="muted">حل المشكلات بخطوات بسيطة وواضحة.</p></div><div class="g card reveal" style="--d:.22s"><h3>🎨 الإبداع</h3><p class="muted">الإنتاج عبر ألعاب وقصص ومواقع بسيطة.</p></div><div class="g card reveal" style="--d:.32s"><h3>🤝 التعاون</h3><p class="muted">مشاريع جماعية وتبادل أفكار.</p></div><div class="g card reveal" style="--d:.42s"><h3>🎤 الثقة والعرض</h3><p class="muted">عرض المشاريع أمام الأهل والزملاء.</p></div>
+</div>
+</div>
+</section>
+<section class="section alt" id="about">
+<div class="container">
+<div class="title">
+<h2 class="reveal" style="--d:.0s">💙 من نحن</h2>
+<p class="muted reveal" style="--d:.06s">start earlier برنامج تعليمي أونلاين للصغار والمبتدئين</p>
+</div>
+<div class="about-wrap">
+<div class="about-card reveal" style="--d:.12s">
+<p>مسارات مبسّطة وممتعة عبر Scratch / Python / Web لتمكين الطالب من صناعة أول لعبة أو موقع.</p>
+<div class="about-bullets">
+<div>✅ حصص مباشرة وتفاعل مستمر</div>
+<div>✅ متابعة واتساب وتقييم دوري</div>
+<div>✅ مشاريع عملية وشهادات إنجاز</div>
+</div>
+</div>
+<div aria-hidden="true" class="about-ill reveal" style="--d:.18s"></div>
+</div>
+</div>
+</section>
+<section class="section" id="curriculum">
+<div class="container">
+<div class="title">
+<h2 class="reveal" style="--d:.0s">📚 مناهجنا</h2>
+<p class="muted reveal" style="--d:.06s">اختر المسار المناسب وابدأ الآن</p>
+</div>
+<div class="curr-grid">
+<article class="curr-card reveal" style="--d:.12s">
+<div class="curr-badge">Scratch</div>
+<h3>🧒 أطفال 6–11</h3>
+<p class="muted">برمجة مرئية عبر قصص وألعاب وتفاعل ممتع.</p>
+</article>
+<article class="curr-card reveal" style="--d:.18s">
+<div class="curr-badge">Python</div>
+<h3>🧑 مبتدئون 12+</h3>
+<p class="muted">أساسيات بايثون + مشاريع ألعاب صغيرة.</p>
+</article>
+<article class="curr-card reveal" style="--d:.24s">
+<div class="curr-badge">Web</div>
+<h3>🌐 أساسيات الويب</h3>
+<p class="muted">HTML / CSS / JS لبناء صفحات تفاعلية وPortfolio.</p>
+</article>
+</div>
+</div>
+</section>
+<section class="section" id="outcomes">
+<div class="container">
+<div class="title">
+<h2 class="reveal" style="--d:.0s">🏁 مخرجات التعلّم</h2>
+<p class="muted reveal" style="--d:.06s">مهارات تقنية وشخصية</p>
+</div>
+<div class="out-grid">
+<div class="out-card reveal" style="--d:.12s"><h3>🧠 حل المشكلات</h3><p class="muted">تفكير منطقي وخطوات واضحة.</p></div>
+<div class="out-card reveal" style="--d:.18s"><h3>🤝 العمل الجماعي</h3><p class="muted">تنفيذ مهام مع الزملاء.</p></div>
+<div class="out-card reveal" style="--d:.24s"><h3>🚀 الإبداع</h3><p class="muted">ألعاب وقصص من صنع الطالب.</p></div>
+<div class="out-card reveal" style="--d:.30s"><h3>🎤 العرض والثقة</h3><p class="muted">عرض المشروع للأهل والأصدقاء.</p></div>
+</div>
+</div>
+</section>
+<section class="section certificates" style="background:#f9fafc; padding:50px 0;">
+<div class="container">
+<div class="title" style="text-align:center; margin-bottom:30px;">
+<span class="badge" style="background:#e7f0ff; color:#1e40af; padding:6px 14px; border-radius:20px; font-weight:bold;">🏆 شهادات التقدير</span>
+<h2 style="margin-top:10px;">نمنح طلابنا شهادات إنجاز مميزة عند إتمام المشاريع</h2>
+</div>
+<div class="swiper cert-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<div class="cert-card">
+<div class="cert-media" style="background-image:url('https://cdn.pixabay.com/photo/2017/07/31/11/21/certificate-2555721_1280.jpg'); height:200px; background-size:cover; background-position:center;"></div>
+<div class="cert-body" style="text-align:center; padding:12px;">
+<h3>شهادة إنجاز برمجة Scratch</h3>
+</div>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="cert-card">
+<div class="cert-media" style="background-image:url('https://cdn.pixabay.com/photo/2016/11/29/05/08/award-1869335_1280.jpg'); height:200px; background-size:cover; background-position:center;"></div>
+<div class="cert-body" style="text-align:center; padding:12px;">
+<h3>شهادة تميز Python</h3>
+</div>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="cert-card">
+<div class="cert-media" style="background-image:url('https://cdn.pixabay.com/photo/2016/11/21/12/59/award-1846416_1280.jpg'); height:200px; background-size:cover; background-position:center;"></div>
+<div class="cert-body" style="text-align:center; padding:12px;">
+<h3>شهادة أساسيات HTML/CSS</h3>
+</div>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="cert-card">
+<div class="cert-media" style="background-image:url('https://cdn.pixabay.com/photo/2017/09/04/18/12/success-2713573_1280.jpg'); height:200px; background-size:cover; background-position:center;"></div>
+<div class="cert-body" style="text-align:center; padding:12px;">
+<h3>شهادة مشروع التخرج</h3>
+</div>
+</div>
+</div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+</div>
+</section>
+<section class="section" id="testimonials">
+<div class="container">
+<div class="title" style="text-align:center; margin-bottom:18px">
+<span class="badge">آراء أولياء الأمور</span>
+<h2>تجارب حقيقية تحكّي الفرق</h2>
+<p class="muted" style="margin:6px 0 0">انطباعات مختصرة من أهالينا بعد انتهاء أبنائهم من البرامج</p>
+</div>
+<div class="swiper testimonials-swiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide">
+<div class="t-card">
+<div class="t-head">
+<img alt="ولي أمر" class="t-avatar" src="https://i.pravatar.cc/100?img=12"/>
+<div><strong>أم أحمد</strong><div class="t-stars">★★★★★</div></div>
+</div>
+<p class="t-text">ابني بقى متحمّس للتعلّم، وبقى يطبّق اللي اتعلمه في البيت. تجربة ممتازة.</p>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="t-card">
+<div class="t-head">
+<img alt="ولي أمر" class="t-avatar" src="https://i.pravatar.cc/100?img=32"/>
+<div><strong>أبو محمد</strong><div class="t-stars">★★★★★</div></div>
+</div>
+<p class="t-text">المدرّسين متعاونين جدًا والمحتوى ممتع. أنصح بها لأي ولي أمر.</p>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="t-card">
+<div class="t-head">
+<img alt="ولي أمر" class="t-avatar" src="https://i.pravatar.cc/100?img=15"/>
+<div><strong>أم سارة</strong><div class="t-stars">★★★★☆</div></div>
+</div>
+<p class="t-text">لاحظت فرق واضح في مهارات بنتي التقنية وثقتها بنفسها.</p>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="t-card">
+<div class="t-head">
+<img alt="ولي أمر" class="t-avatar" src="https://i.pravatar.cc/100?img=47"/>
+<div><strong>أبو علي</strong><div class="t-stars">★★★★★</div></div>
+</div>
+<p class="t-text">منهج مبسّط ومشاريع عملية بتخلي الطفل يحب البرمجة فعلًا.</p>
+</div>
+</div>
+<div class="swiper-slide">
+<div class="t-card">
+<div class="t-head">
+<img alt="ولي أمر" class="t-avatar" src="https://i.pravatar.cc/100?img=5"/>
+<div><strong>أم خالد</strong><div class="t-stars">★★★★★</div></div>
+</div>
+<p class="t-text">الدعم والمتابعة ممتازين، والنتيجة باينة في مستوى ابني.</p>
+</div>
+</div>
+</div>
+<div class="swiper-pagination"></div>
+</div>
+</div>
+</section>
+<section class="section" id="faq">
+<div class="container">
+<div class="title">
+<h2 class="reveal" style="--d:.0s">❓ أسئلة شائعة</h2>
+<p class="muted reveal" style="--d:.06s">تواصل معنا لو عندك أي استفسار</p>
+</div>
+<div class="faq">
+<details class="accordion reveal" style="--d:.12s">
+<summary>العمر المناسب؟</summary>
+<p class="muted">من 6 سنوات فأكثر.</p>
+</details>
+<details class="accordion reveal" style="--d:.18s">
+<summary>هل المحتوى أونلاين؟</summary>
+<p class="muted">نعم، محاضرات مباشرة.</p>
+</details>
+<details class="accordion reveal" style="--d:.24s">
+<summary>هل توجد شهادة؟</summary>
+<p class="muted">نعم، شهادة إنجاز.</p>
+</details>
+</div>
+</div>
+</section>
+<section class="section" id="contact">
+<div class="container">
+<div class="title">
+<h2 class="reveal" style="--d:.0s">💬 تواصل معنا</h2>
+<p class="muted reveal" style="--d:.06s">رد خلال 24 ساعة</p>
+</div>
+<form class="contact-form reveal" onsubmit="event.preventDefault(); alert(successText);">
+<input class="input" placeholder="الاسم 😊" required=""/>
+<input class="input" placeholder="رقم الهاتف 📞" required="" type="tel"/>
+<textarea class="input" placeholder="ملاحظات ✍️" rows="4"></textarea>
+<div class="form-actions">
+<a class="btn outline" href="mailto:hello@startearlier.example">البريد ✉️</a>
+<a class="btn" href="https://wa.me/201000000000" target="_blank">WhatsApp 💬</a>
+<button class="btn" type="submit">أرسل الطلب 🚀</button>
+</div>
+</form>
+</div>
+</section>
+<footer style="background: linear-gradient(135deg, #2563eb, #1e40af); color: white; padding: 40px 0;">
+<div class="container" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: space-between; align-items: center;">
+<div style="flex: 1; min-width: 250px;">
+<h3 style="margin: 0 0 10px;">أكاديميتنا</h3>
+<p style="margin: 0; color: rgba(255,255,255,0.85);">نسعى لتقديم أفضل تجربة تعليمية تفاعلية للطلاب، مع دعم متواصل ومحتوى متميز.</p>
+</div>
+<div style="flex: 1; min-width: 200px;">
+<h4 style="margin-bottom: 10px;">روابط سريعة</h4>
+<ul style="list-style: none; padding: 0; margin: 0;">
+<li><a href="#" style="color: white; text-decoration: none;">الرئيسية</a></li>
+<li><a href="#" style="color: white; text-decoration: none;">الدورات</a></li>
+<li><a href="#" style="color: white; text-decoration: none;">اتصل بنا</a></li>
+</ul>
+</div>
+<div style="flex: 1; min-width: 200px;">
+<h4 style="margin-bottom: 10px;">تواصل معنا</h4>
+<p style="margin: 0; color: rgba(255,255,255,0.85);">البريد: info@example.com</p>
+<p style="margin: 0; color: rgba(255,255,255,0.85);">الهاتف: +966 55 555 5555</p>
+</div>
+</div>
+<div style="flex: 1; min-width: 200px; text-align: center;">
+<h4 style="margin-bottom: 14px;">تابعنا على</h4>
+<div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
+<a href="#" style="background: #3B5998; color: white; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 26px; text-decoration: none;"><i class="fab fa-facebook-f"></i></a>
+<a href="#" style="background: #55ACEE; color: white; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 26px; text-decoration: none;"><i class="fab fa-twitter"></i></a>
+<a href="#" style="background: #E1306C; color: white; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 26px; text-decoration: none;"><i class="fab fa-instagram"></i></a>
+<a href="#" style="background: #25D366; color: white; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 26px; text-decoration: none;"><i class="fab fa-whatsapp"></i></a>
+<a href="#" style="background: #FF0000; color: white; width: 56px; height: 56px; display: flex; align-items: center; justify-content: center; border-radius: 50%; font-size: 26px; text-decoration: none;"><i class="fab fa-youtube"></i></a>
+</div>
+</div>
+</footer>
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+document.querySelectorAll('.reveal,.card').forEach(el=>io.observe(el));
+</script>
+<script>
+const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.2});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+<script>
+// Testimonials slider
+(function(){
+  const slider = document.getElementById('tslider');
+  if(!slider) return;
+  const track = slider.querySelector('.slides');
+  const slides = Array.from(slider.querySelectorAll('.slide'));
+  const next = slider.querySelector('.next');
+  const prev = slider.querySelector('.prev');
+  const dotsWrap = slider.querySelector('#tdots');
+  let index = 0, timer;
+  function buildDots(){
+    slides.forEach((_,i)=>{
+      const d = document.createElement('div');
+      d.className = 'dot' + (i===0?' active':'');
+      d.addEventListener('click', ()=>go(i));
+      dotsWrap.appendChild(d);
+    });
+  }
+  function go(i){
+    index = (i + slides.length) % slides.length;
+    track.style.transform = 'translateX(' + (-index*100) + '%)';
+    dotsWrap.querySelectorAll('.dot').forEach((d,k)=>d.classList.toggle('active', k===index));
+    reset();
+  }
+  function reset(){ clearInterval(timer); timer = setInterval(()=>go(index+1), 4000); }
+  buildDots(); go(0);
+  next.addEventListener('click', ()=>go(index+1));
+  prev.addEventListener('click', ()=>go(index-1));
+})();
+
+// Contact form success text
+var successText = "تم الإرسال! سنتواصل معك قريبًا 🤝";
+</script>
+<a aria-label="WhatsApp" class="wa-float" href="https://wa.me/201000000000" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+<!-- Swiper JS -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  var certSwiper = new Swiper('.certificates-swiper', {
+    slidesPerView: 1,
+    spaceBetween: 14,
+    loop: true,
+    autoplay: { delay: 2800, disableOnInteraction: false },
+    pagination: { el: '.certificates .swiper-pagination', clickable: true },
+    navigation: {
+      nextEl: '.certificates .swiper-button-next',
+      prevEl: '.certificates .swiper-button-prev',
+    },
+    breakpoints: {
+      640: { slidesPerView: 1.2, spaceBetween: 14 },
+      900: { slidesPerView: 2, spaceBetween: 16 },
+      1100: { slidesPerView: 3, spaceBetween: 16 }
+    }
+  });
+});
+</script>
+<script>
+  document.addEventListener('DOMContentLoaded', function(){
+    var swiper = new Swiper('.cert-swiper', {
+      loop: true,
+      autoplay: { delay: 3200, disableOnInteraction: false },
+      spaceBetween: 16,
+      slidesPerView: 1.1,
+      centeredSlides: false,
+      grabCursor: true,
+      pagination: { el: '.cert-swiper .swiper-pagination', clickable: true },
+      navigation: { nextEl: '.cert-swiper .swiper-button-next', prevEl: '.cert-swiper .swiper-button-prev' },
+      breakpoints: {
+        560: { slidesPerView: 1.5 },
+        900: { slidesPerView: 2.5 },
+        1140:{ slidesPerView: 3 }
+      }
+    });
+  });
+</script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  new Swiper('.cert-swiper', {
+    loop: true,
+    spaceBetween: 20,
+    slidesPerView: 1,
+    navigation: {
+      nextEl: '.swiper-button-next',
+      prevEl: '.swiper-button-prev',
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    }
+  });
+});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  new Swiper('.cert-swiper', {
+    loop: true,
+    spaceBetween: 20,
+    centeredSlides: true,
+    autoplay: {
+      delay: 2500,
+      disableOnInteraction: false,
+    },
+    pagination: {
+      el: '.swiper-pagination',
+      clickable: true,
+    },
+    breakpoints: {
+      768: { slidesPerView: 2 },
+      1024: { slidesPerView: 3 }
+    }
+  });
+});
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', function(){
+  new Swiper('#testimonials .testimonials-swiper', {
+    loop: true,
+    spaceBetween: 18,
+    autoplay: { delay: 2800, disableOnInteraction: false },
+    slidesPerView: 1,
+    centeredSlides: true,
+    pagination: { el: '#testimonials .swiper-pagination', clickable: true },
+    breakpoints: { 768: { slidesPerView: 2 }, 1024: { slidesPerView: 3, centeredSlides: false } }
+  });
+});
+</script>
+</body>
+</html>
